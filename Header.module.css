@@ -1,0 +1,73 @@
+.header {
+  background-color: var(--pico-white);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  position: relative;
+  z-index: 10;
+}
+
+.nav {
+  padding-top: 0.75rem;    
+  padding-bottom: 0.75rem; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  flex-wrap: wrap; 
+  gap: 1rem; 
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logoImage {
+  height: 2.5rem;
+  width: auto;
+  margin-right: 0.5rem; 
+}
+
+.logoText {
+  font-size: 1.875rem; 
+  font-weight: 700;
+  color: var(--pico-teal-dark);
+  letter-spacing: -0.05em; 
+}
+
+.featureList {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.featureList span {
+  font-size: 0.875rem; 
+  font-weight: 500;
+  color: var(--pico-gray-text);
+  display: flex;
+  align-items: center;
+  gap: 0.375rem; 
+  transition: color 0.2s ease-in-out;
+}
+
+.featureList span::before {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--pico-teal);
+  opacity: 0.6;
+  transition: all 0.2s ease-in-out;
+}
+
+@media (hover: hover) {
+  .featureList span:hover {
+    color: var(--pico-teal-dark); 
+  }
+  
+  .featureList span:hover::before {
+    opacity: 1; 
+    transform: scale(1.1); 
+    box-shadow: 0 0 8px 1px rgba(0, 184, 169, 0.5);
+}
